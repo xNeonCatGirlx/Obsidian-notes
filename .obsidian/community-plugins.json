@@ -1,8 +1,8 @@
 [
   "table-editor-obsidian",
   "calendar",
-  "obsidian-discordrpc",
   "enchanted-animations",
   "obsidian-tasks-plugin",
-  "github-sync"
+  "github-sync",
+  "themed-discord-rpc"
 ]
