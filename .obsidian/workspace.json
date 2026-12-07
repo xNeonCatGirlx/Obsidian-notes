@@ -11,10 +11,14 @@
             "id": "d8a0ae350931e049",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/10. Fluids again - Continuity.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "10. Fluids again - Continuity"
             }
           }
         ]
@@ -79,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 252.24609375,
-    "collapsed": true
+    "width": 252.24609375
   },
   "right": {
     "id": "24ce1c9357f729de",
@@ -209,6 +212,7 @@
   },
   "active": "d8a0ae350931e049",
   "lastOpenFiles": [
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/10. Fluids again - Continuity.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/5. Reversibility & Entropy.md",
@@ -248,7 +252,6 @@
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/2. Equilibrium.md",
     "Applied Design and Practice EN1217/Statics/Design task 2.md",
     "Applied Design and Practice EN1217/Statics/Images",
-    "Untitled 1.md",
     "Applied Design and Practice EN1217/Statics",
     "Engineering Maths and Computation EN1211/Math/Images",
     "Engineering Maths and Computation EN1211/Math",
