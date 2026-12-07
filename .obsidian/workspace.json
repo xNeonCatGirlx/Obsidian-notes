@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5,
-    "collapsed": true
+    "width": 301.5
   },
   "right": {
     "id": "24ce1c9357f729de",
@@ -214,8 +213,9 @@
   },
   "active": "a391b4fe701c2873",
   "lastOpenFiles": [
-    "未命名 1.md",
+    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/7.  Fluids.md",
+    "未命名 1.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/8.  Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/2.  1st Law, NFEE, and processes.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/1.  Heat and Work.md",
@@ -240,7 +240,6 @@
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics",
     "file:E:/下载/README.md",
     "Fundamentals of Mechanical Engineering/3. Thermofluids/3. Efficiency, performance, and SFEE.md",
-    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/3. Circular Motion.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/Images",
