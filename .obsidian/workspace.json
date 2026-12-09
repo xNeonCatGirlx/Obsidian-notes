@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5
+    "width": 301.5,
+    "collapsed": true
   },
   "right": {
     "id": "24ce1c9357f729de",
@@ -213,7 +214,7 @@
   },
   "active": "a391b4fe701c2873",
   "lastOpenFiles": [
-    "Pasted image 20261209074039.png",
+    "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/Images/Pasted image 20261209074039.png",
     "未命名 1.md",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids again - Continuity.md",
     "Untitled 1.md",
