@@ -11,10 +11,14 @@
             "id": "937fad98d60ecfd2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Untitled"
             }
           }
         ]
@@ -209,6 +213,8 @@
   },
   "active": "937fad98d60ecfd2",
   "lastOpenFiles": [
+    "Untitled.md",
+    "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/Images/Pasted image 20261209070107.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/10. Fluids again - Continuity.md",
     "Pasted image 20261209070107.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/8. Fluids.md",
@@ -224,7 +230,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207093214.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207092632.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207092151.png",
-    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/5. Reversibility & Entropy.md",
@@ -235,7 +240,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261123103610.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261123101547.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261123101237.png",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261123095823.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/5 & 6 General Plane Motion.md",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/Images",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/7.  Fluids.md",
