@@ -171,7 +171,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering/3. Thermofluids/1. Heat and Work.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
