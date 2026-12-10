@@ -1,8 +1,4 @@
 Just a simple github repository for my notes taken in University about Mechanical Engineering
 
 Recommended to open with Obsidian [https://obsidian.md/]
-Third party plugins used to create this note:
-
-Github Sync
-
-Latex Suite
+Third party plugins used to create this note: Github Sync, Latex Suite
