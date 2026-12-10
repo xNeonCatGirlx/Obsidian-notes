@@ -15,7 +15,17 @@
               "state": {
                 "file": "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids again - Continuity.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
               "icon": "lucide-file",
               "title": "10. Fluids again - Continuity"
