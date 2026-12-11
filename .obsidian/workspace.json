@@ -11,10 +11,24 @@
             "id": "57281c09d755622c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "7. Fluids"
             }
           }
         ]
@@ -165,26 +179,6 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "2d8bffc2b6a29de6",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "a7dc5cd954ee75a2",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
-            }
           }
         ]
       }
@@ -202,17 +196,16 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
       "github-sync:Sync with Remote": false
     }
   },
   "active": "57281c09d755622c",
   "lastOpenFiles": [
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261210070554.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids again - Continuity.md",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids Q.md",
     "Pasted image 20261210070554.png",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/4. Temperature and Heat.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/3. Efficiency, performance, and SFEE.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/2. 1st Law, NFEE, and processes.md",
@@ -233,7 +226,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids",
     "5 & 6 General Plane Motion.md",
     "4. Relative motion.md",
-    "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/Images/Pasted image 20261209092756.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/7. Fluids.md",
     "Untitled 2.md",
     "Untitled.md",

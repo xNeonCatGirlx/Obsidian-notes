@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "durationMs": 125,
+  "strength": 1,
+  "opacity": 1,
+  "colorMode": "theme",
+  "customColor": "#ffc0cb",
+  "glow": true
+}
