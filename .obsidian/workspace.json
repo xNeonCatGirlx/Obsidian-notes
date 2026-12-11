@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "7. Fluids"
+              "title": "11 & 12 Introduction to Kinetic Equations"
             }
           }
         ]
@@ -201,9 +201,9 @@
   },
   "active": "57281c09d755622c",
   "lastOpenFiles": [
-    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
-    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
+    "Untitled.md",
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261210070554.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids again - Continuity.md",
