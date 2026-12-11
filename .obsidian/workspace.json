@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "11 & 12 Introduction to Kinetic Equations"
+              "title": "Moment of intertia"
             }
           }
         ]
@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 252.24609375,
-    "collapsed": true
+    "width": 252.24609375
   },
   "right": {
     "id": "24ce1c9357f729de",
@@ -202,9 +201,10 @@
   },
   "active": "57281c09d755622c",
   "lastOpenFiles": [
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Untitled.md",
-    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261210070554.png",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/10. Fluids again - Continuity.md",
@@ -239,7 +239,6 @@
     "未命名 1.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/7. Fluids.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics/Images",
     "Fundamentals of Mechanical Engineering EN1213/4. Dynamics",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics",
