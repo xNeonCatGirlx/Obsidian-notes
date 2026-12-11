@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "8. Fluids"
             }
+          },
+          {
+            "id": "12595be06a529804",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -172,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
+                "file": "未命名.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,8 +227,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "a391b4fe701c2873",
+  "active": "12595be06a529804",
   "lastOpenFiles": [
+    "未命名.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
     "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
@@ -219,7 +247,6 @@
     "未命名 1.md",
     "Untitled 1.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261209072919.png",
-    "未命名.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261209070107.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261208094633.png",
     "4. Relative motion.md",
@@ -228,7 +255,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207093330.png",
     "Pasted image 20261207093330.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207093214.png",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/5. Reversibility & Entropy.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/4. Temperature and Heat.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/3. Efficiency, performance, and SFEE.md",
@@ -245,7 +271,6 @@
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/4. Forming.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/5. Joining.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/3. Casting.md",
-    "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/2. Milling, Drilling & Broaching.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Images",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids",
