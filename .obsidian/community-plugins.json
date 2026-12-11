@@ -1,5 +1,10 @@
 [
   "enchanted-animations",
+<<<<<<< HEAD
+=======
+  "themed-discord-rpc",
+>>>>>>> f2cb8e6a3fc4d705646bf68b0a03b1376942fb78
   "obsidian-latex-suite",
-  "github-sync"
+  "github-sync",
+  "neovide-cursor-trail"
 ]
