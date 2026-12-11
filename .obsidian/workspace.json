@@ -78,9 +78,33 @@
               "icon": "lucide-file",
               "title": "未命名 1"
             }
+          },
+          {
+            "id": "6e5d155095781b9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "未命名 2"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -221,7 +245,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "未命名 1.md",
+                "file": "未命名 2.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -251,9 +275,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "db653f0de27ea8c6",
+  "active": "6e5d155095781b9e",
   "lastOpenFiles": [
+    "未命名 2.md",
     "未命名 1.md",
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
     "未命名.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
@@ -275,7 +301,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261208094633.png",
     "4. Relative motion.md",
     "5 & 6 General Plane Motion.md",
-    "未命名 2.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207093330.png",
     "Pasted image 20261207093330.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261207093214.png",
@@ -294,7 +319,6 @@
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/Images",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/4. Forming.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/5. Joining.md",
-    "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/3. Casting.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Images",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids",
