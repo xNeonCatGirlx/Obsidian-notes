@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "11&12 Introduction to Kinetic Equations"
+              "title": "7. Fluids"
             }
           }
         ]
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,8 +204,8 @@
   },
   "active": "a391b4fe701c2873",
   "lastOpenFiles": [
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids again - Continuity.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids again - Continuity.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261210070554.png",
