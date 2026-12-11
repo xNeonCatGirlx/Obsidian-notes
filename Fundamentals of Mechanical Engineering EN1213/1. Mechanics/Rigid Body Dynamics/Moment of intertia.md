@@ -9,4 +9,4 @@ Mass per unit area = $\frac{M}{\pi R^2}$
 
 For a long slender rod of mass m and length L, $I = \frac{mL^2}{12}$ 
 For a thin ring of mass m and radius r, $I = mr^2$
-For a solid disk of mas
+For a solid disk of mass M and radius R, $I = \frac{MR^2}{2}$

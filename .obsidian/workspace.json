@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "8. Fluids"
             }
+          },
+          {
+            "id": "dfc1a6383e724892",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "未命名.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "未命名"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -172,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
+                "file": "未命名.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,13 +227,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "a391b4fe701c2873",
+  "active": "dfc1a6383e724892",
   "lastOpenFiles": [
     "未命名.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "未命名 2.md",
     "未命名 1.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
     "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
