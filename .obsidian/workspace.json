@@ -11,24 +11,10 @@
             "id": "672febf4672e51bd",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Diary.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Diary"
+              "title": "新标签页"
             }
           }
         ]
@@ -200,7 +186,7 @@
       "bases:新建数据库": false
     }
   },
-  "active": "672febf4672e51bd",
+  "active": "748d1b04c9348086",
   "lastOpenFiles": [
     "Diary.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
