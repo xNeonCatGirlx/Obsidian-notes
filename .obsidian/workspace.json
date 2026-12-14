@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "11. Fluids"
             }
+          },
+          {
+            "id": "1300a43b8af4b11c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,10 +226,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "a391b4fe701c2873",
+  "active": "1300a43b8af4b11c",
   "lastOpenFiles": [
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
+    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids again - Continuity.md",
     "SWOT analysis.md",
     "未命名.md",
@@ -212,7 +238,6 @@
     "未命名 1.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
-    "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
