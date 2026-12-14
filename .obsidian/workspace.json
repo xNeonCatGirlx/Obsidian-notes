@@ -30,33 +30,8 @@
               "icon": "lucide-file",
               "title": "11. Fluids"
             }
-          },
-          {
-            "id": "1300a43b8af4b11c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Untitled"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,7 +201,7 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "1300a43b8af4b11c",
+  "active": "a391b4fe701c2873",
   "lastOpenFiles": [
     "Untitled.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
