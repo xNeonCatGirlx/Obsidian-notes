@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5,
-    "collapsed": true
+    "width": 301.5
   },
   "right": {
     "id": "24ce1c9357f729de",
@@ -203,10 +202,11 @@
   },
   "active": "a391b4fe701c2873",
   "lastOpenFiles": [
-    "Untitled.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids again - Continuity.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
+    "Untitled.md",
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "SWOT analysis.md",
     "未命名.md",
     "未命名 2.md",
@@ -215,7 +215,6 @@
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11 & 12 Introduction to Kinetic Equations.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/11&12 Introduction to Kinetic Equations.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images/Pasted image 20261210070554.png",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics",
