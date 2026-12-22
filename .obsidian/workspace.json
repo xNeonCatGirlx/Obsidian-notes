@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/1. Introduction to dynamics.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/2. Differentiation of vectors.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "1. Introduction to dynamics"
+              "title": "2. Differentiation of vectors"
             }
           }
         ]
@@ -203,13 +203,14 @@
   },
   "active": "d40ba30a4171b713",
   "lastOpenFiles": [
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/1. Introduction to dynamics.md",
+    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/2. Differentiation of vectors.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Materials and their properties.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/3. Casting.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
-    "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/1. Introduction to dynamics.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/4. Forming.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/2. Milling, Drilling & Broaching.md",
@@ -242,7 +243,6 @@
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/4. Temperature and Heat.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/3. Efficiency, performance, and SFEE.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/2. 1st Law, NFEE, and processes.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Thermodynamics/1. Heat and Work.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images 1",
     "Fundamentals of Mechanical Engineering EN1213/4. Fluids",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Images",
