@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/2. Differentiation of vectors.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2. Differentiation of vectors"
+              "title": "Moment of intertia"
             }
           }
         ]
@@ -93,8 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 301.5,
-    "collapsed": true
+    "width": 301.5
   },
   "right": {
     "id": "24ce1c9357f729de",
