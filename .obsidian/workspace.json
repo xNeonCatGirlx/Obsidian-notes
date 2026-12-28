@@ -16,7 +16,9 @@
                 "file": "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/2. Milling, Drilling & Broaching.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
