@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
+                "file": "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "7. Fluids"
+              "title": "8. Fluids"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "6be071eca9a241a2",
   "lastOpenFiles": [
+    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/2. Milling, Drilling & Broaching.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Moment of intertia.md",
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/1. Introduction to dynamics.md",
@@ -211,7 +212,6 @@
     "Fundamentals of Mechanical Engineering EN1213/1. Mechanics/Rigid Body Dynamics/Materials and their properties.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/3. Casting.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/10. Fluids Q.md",
-    "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/7. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/11. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/3. Thermofluids/Fluids/8. Fluids.md",
     "Fundamentals of Mechanical Engineering EN1213/2. Materials & Manufacturing/4. Forming.md",
